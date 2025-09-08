@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment
+.venv/
+env/
+venv/
+
+# Playwright storage state
+jiji_session.json
+
+# Data files
+data/
+*.xlsx
+
+# System
+.DS_Store
